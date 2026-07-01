@@ -1,4 +1,4 @@
-# Alex Chen — 3D Portfolio
+# 3D Portfolio
 
 A professional 3D portfolio website built with React, React Three Fiber, Framer Motion, and Tailwind CSS.
 
