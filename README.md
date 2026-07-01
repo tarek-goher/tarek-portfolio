@@ -1,9 +1,10 @@
-# 3D Portfolio
+# Tarek Abdelkarim — 3D Portfolio
 
-A professional 3D portfolio website built with React, React Three Fiber, Framer Motion, and Tailwind CSS.
+My personal portfolio website, built with React, React Three Fiber, Framer Motion, and Tailwind CSS.
+
+Live: https://tarek-portfolio-five.vercel.app/
 
 ## Stack
-
 - **React 19** + TypeScript
 - **React Three Fiber** + Drei — 3D icosahedron in the hero
 - **Framer Motion** — scroll-triggered animations throughout
@@ -13,7 +14,7 @@ A professional 3D portfolio website built with React, React Three Fiber, Framer 
 
 ## Getting started
 
-```bash
+\`\`\`bash
 # Install dependencies
 npm install
 
@@ -28,9 +29,9 @@ npm run build
 
 # Preview the production build
 npm run preview
-```
+\`\`\`
 
-## Customising
+## Project structure
 
 | What to change | File |
 |---|---|
@@ -42,9 +43,10 @@ npm run preview
 | Colour palette | `src/index.css` — `:root` and `.dark` CSS variables |
 
 ## Dark / light mode
-
 Dark mode is the default. The toggle in the top-right corner switches modes and persists the choice in `localStorage`.
 
 ## 3D element
-
 The hero uses a React Three Fiber `Canvas` with a wireframe icosahedron. The component automatically falls back to a CSS-animated orb in environments where WebGL is unavailable.
+
+## About me
+Full Stack Developer based in Cairo, Egypt. Reach me at taroka430@gmail.com.
